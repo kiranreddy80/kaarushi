@@ -14,7 +14,9 @@ import ComingSoonPopup from '../components/ComingSoon/ComingSoonPopup';
 import ElectronicsSection from '../components/Electronics/ElectronicsSection';
 import Contact  from '../components/contact/ContactSection';
 import TermsPrivacySection from '../components/Terms&privacypolicy/TermsPrivacySection';
-import Cooldrink from '../components/Products/snacksAndDrinks';
+
+import Cooldrink from '../components/Products/SnacksAndDrinks';
+
 import RefundPolicy from '../components/refund/RefundPolicy';
 import PrivacyPolicy from '../components/privacy/PrivacyPolicy';
 import AboutUs from '../components/AboutUs';
@@ -54,8 +56,7 @@ const Home = () => {
       {/* Beauty & Personal Care Section */}
       <BeautyPersonalCare />
       
-      {/* PREMIUM Home Care Section */}
-      {/* <HomeCareSection /> */}
+     
       
       {/* Deals & Offers Section */}
       <DealsSection />
