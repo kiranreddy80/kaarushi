@@ -21,7 +21,7 @@ image: "https://randomuser.me/api/portraits/women/44.jpg",
 
 const AboutUs = () => {
   return (
-  <section className="bg-white py-20 relative overflow-hidden">
+  <section className="bg-white py-12 sm:py-16 lg:py-20 relative overflow-hidden">
     {/* Big Side Heading */}
 <h1 className="hidden md:block absolute -left-2 top-1/2 -translate-y-1/2 
   text-[100px] font-extrabold tracking-widest text-gray-100 select-none">
@@ -29,7 +29,7 @@ const AboutUs = () => {
 </h1>
 
 
-      <div className="max-w-7xl mx-auto px-6 space-y-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-12 sm:space-y-20">
     
         {/* BRAND INFO */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -75,7 +75,7 @@ const AboutUs = () => {
             <img
               src="https://images.unsplash.com/photo-1580870069867-74c57ee1bb07"
               alt="Skincare products"
-              className="rounded-2xl shadow-lg w-full  h-[600px] object-cover"
+              className="rounded-2xl shadow-lg w-full h-72 sm:h-96 lg:h-[600px] object-cover"
             />
           </div>
         </div>

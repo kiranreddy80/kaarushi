@@ -136,11 +136,11 @@ const navigate = useNavigate();
                 </p>
 
                 {/* APP BUTTONS */}
-                <div className="flex space-x-4 pt-4">
-                  <button className="bg-black hover:bg-gray-800 px-6 py-3 rounded-lg">
+                <div className="flex flex-wrap gap-3 pt-4">
+                  <button className="bg-black hover:bg-gray-800 px-4 sm:px-6 py-3 rounded-lg">
                     App Store
                   </button>
-                  <button className="bg-black hover:bg-gray-800 px-6 py-3 rounded-lg">
+                  <button className="bg-black hover:bg-gray-800 px-4 sm:px-6 py-3 rounded-lg">
                     Google Play
                   </button>
                 </div>

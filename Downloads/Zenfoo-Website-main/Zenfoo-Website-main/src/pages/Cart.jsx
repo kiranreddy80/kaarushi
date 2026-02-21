@@ -105,17 +105,17 @@ const Cart = () => {
   );
 
   const renderCartItems = () => (
-    <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-      <div className="lg:col-span-2 bg-white rounded-xl shadow p-4 space-y-4">
+    <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6">
+      <div className="lg:col-span-2 bg-white rounded-xl shadow p-3 sm:p-4 space-y-4">
         {cartItems.map((item) => (
-          <div key={item.productKey} className="flex items-center gap-4 border-b pb-4 last:border-b-0">
-            <img src={item.image} alt={item.name} className="w-20 h-20 rounded-lg object-cover bg-gray-100" />
-            <div className="flex-1">
-              <h3 className="font-semibold text-gray-900">{item.name}</h3>
+          <div key={item.productKey} className="flex items-start sm:items-center gap-3 sm:gap-4 border-b pb-4 last:border-b-0">
+            <img src={item.image} alt={item.name} className="w-16 h-16 sm:w-20 sm:h-20 rounded-lg object-cover bg-gray-100 shrink-0" />
+            <div className="flex-1 min-w-0">
+              <h3 className="font-semibold text-gray-900 text-sm sm:text-base truncate">{item.name}</h3>
               <p className="text-sm text-gray-500">{item.unit}</p>
               <p className="text-sm font-bold text-gray-900 mt-1">Rs {item.price}</p>
             </div>
-            <div className="flex items-center gap-2 bg-green-600 text-white px-2 py-1 rounded-lg">
+            <div className="flex items-center gap-2 bg-green-600 text-white px-2 py-1 rounded-lg shrink-0">
               <button onClick={() => decrementItem(item.productKey)}>{item.quantity === 1 ? "x" : "-"}</button>
               <span>{item.quantity}</span>
               <button onClick={() => incrementItem(item.productKey)}>+</button>
@@ -124,7 +124,7 @@ const Cart = () => {
         ))}
       </div>
 
-      <div className="bg-white rounded-xl shadow p-4 h-fit">
+      <div className="bg-white rounded-xl shadow p-3 sm:p-4 h-fit">
         <h3 className="font-semibold text-lg text-gray-900 mb-4">Bill Summary</h3>
         <div className="space-y-2 text-sm">
           <div className="flex justify-between">
@@ -148,8 +148,8 @@ const Cart = () => {
   );
 
   const renderCheckout = () => (
-    <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-      <div className="lg:col-span-2 bg-white rounded-xl shadow p-5 space-y-6">
+    <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6">
+      <div className="lg:col-span-2 bg-white rounded-xl shadow p-4 sm:p-5 space-y-6">
         <section>
           <h3 className="text-lg font-semibold mb-3">Delivery Address</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -164,7 +164,7 @@ const Cart = () => {
 
         <section>
           <h3 className="text-lg font-semibold mb-3">Payment Details</h3>
-          <div className="flex gap-3 mb-3">
+          <div className="flex flex-wrap gap-2 sm:gap-3 mb-3">
             {["card", "upi", "cod"].map((method) => (
               <button
                 key={method}
@@ -195,7 +195,7 @@ const Cart = () => {
         {formError && <p className="text-red-600 text-sm">{formError}</p>}
       </div>
 
-      <div className="bg-white rounded-xl shadow p-4 h-fit">
+      <div className="bg-white rounded-xl shadow p-3 sm:p-4 h-fit">
         <h3 className="font-semibold text-lg text-gray-900 mb-4">Order Summary</h3>
         <div className="space-y-2 text-sm">
           <div className="flex justify-between">
@@ -222,7 +222,7 @@ const Cart = () => {
   );
 
   const renderConfirmed = () => (
-    <div className="bg-white rounded-xl shadow p-8 text-center max-w-2xl mx-auto">
+    <div className="bg-white rounded-xl shadow p-5 sm:p-8 text-center max-w-2xl mx-auto">
       <div className="w-16 h-16 mx-auto bg-green-100 rounded-full flex items-center justify-center text-green-700 text-2xl mb-4">
         OK
       </div>
@@ -239,9 +239,9 @@ const Cart = () => {
   );
 
   return (
-    <div className="min-h-screen bg-gray-50 py-10">
+    <div className="min-h-screen bg-gray-50 py-6 sm:py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-3xl font-bold text-gray-900 mb-8">Shopping Cart & Checkout</h1>
+        <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 sm:mb-8">Shopping Cart & Checkout</h1>
 
         {step !== "confirmed" && cartItems.length === 0 ? renderEmpty() : null}
         {step === "cart" && cartItems.length > 0 ? renderCartItems() : null}

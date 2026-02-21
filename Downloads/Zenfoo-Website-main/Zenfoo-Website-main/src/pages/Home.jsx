@@ -25,7 +25,7 @@ const Home = () => {
   const [showComingSoon, setShowComingSoon] = useState(true);
 
   return (
-    <div className="min-h-screen bg-zenfoo-light w-full" style={{ margin: 16, padding: 24 }}>
+    <div className="min-h-screen bg-zenfoo-light w-full px-3 sm:px-4 md:px-6 lg:px-8">
       {/* Coming Soon Popup */}
       {showComingSoon && <ComingSoonPopup onClose={() => setShowComingSoon(false)} />}
       
