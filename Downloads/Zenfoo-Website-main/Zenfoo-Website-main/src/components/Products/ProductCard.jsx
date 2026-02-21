@@ -1,0 +1,109 @@
+import React, { useState } from "react";
+import { getFallbackImage } from "../../utils/fallbackImages";
+import { useCart } from "../../context/CartContext";
+
+const ProductCard = ({ product }) => {
+  const { addToCart, incrementItem, decrementItem, getItemQuantity } = useCart();
+  const quantity = getItemQuantity(product);
+  const [imageLoaded, setImageLoaded] = useState(false);
+  const [imageError, setImageError] = useState(false);
+  const [currentImage, setCurrentImage] = useState(product.image);
+
+  const productKey = `${product.name}__${product.unit}`;
+
+  const handleImageError = () => {
+    if (!imageError) {
+      setImageError(true);
+      setCurrentImage(getFallbackImage(product.name));
+    }
+  };
+
+  const handleAddToCart = () => {
+    addToCart(product);
+  };
+
+  const handleIncrement = () => {
+    incrementItem(productKey);
+  };
+
+  const handleDecrement = () => {
+    decrementItem(productKey);
+  };
+
+  return (
+    <div className="flex-shrink-0 w-36 bg-white rounded-xl shadow-sm hover:shadow-md transition-all duration-300 border border-zenfoo-muted/20 overflow-hidden group">
+      <div className="relative h-28 bg-zenfoo-muted/10 overflow-hidden">
+        {!imageLoaded && !imageError && (
+          <div className="absolute inset-0 bg-zenfoo-muted/20 animate-pulse"></div>
+        )}
+
+        {imageError && (
+          <div className="absolute inset-0 bg-gradient-to-br from-zenfoo-muted/20 to-zenfoo-muted/30 flex items-center justify-center">
+            <div className="text-zenfoo-muted text-2xl">[]</div>
+          </div>
+        )}
+
+        <img
+          src={currentImage}
+          alt={product.name}
+          loading="lazy"
+          onLoad={() => setImageLoaded(true)}
+          onError={handleImageError}
+          className={`w-full h-full object-cover transition-opacity duration-300 ${
+            imageLoaded && !imageError ? "opacity-100" : "opacity-0"
+          }`}
+        />
+      </div>
+
+      <div className="p-2">
+        <h3 className="text-xs font-medium text-zenfoo-dark mb-1 line-clamp-2 leading-tight h-8">
+          {product.name}
+        </h3>
+
+        <p className="text-xs text-zenfoo-muted mb-2">{product.unit}</p>
+
+        <div className="flex items-center justify-between">
+          <div className="flex flex-col">
+            <span className="text-sm font-bold text-zenfoo-dark">Rs {product.price}</span>
+            {product.originalPrice > product.price && (
+              <span className="text-xs text-zenfoo-muted line-through">
+                Rs {product.originalPrice}
+              </span>
+            )}
+          </div>
+
+          {quantity === 0 ? (
+            <button
+              onClick={handleAddToCart}
+              className="bg-zenfoo-primary text-white text-xs px-3 py-1 rounded-lg font-semibold hover:bg-green-600 transition-colors duration-200 whitespace-nowrap"
+              style={{ backgroundColor: "#9AC444" }}
+            >
+              ADD
+            </button>
+          ) : (
+            <div
+              className="flex items-center space-x-2 text-white rounded-lg px-2 py-1"
+              style={{ backgroundColor: "#9AC444" }}
+            >
+              <button
+                onClick={handleDecrement}
+                className="text-xs font-bold hover:bg-green-600 rounded transition-colors duration-200 w-4 h-4 flex items-center justify-center"
+              >
+                {quantity === 1 ? "x" : "-"}
+              </button>
+              <span className="text-xs font-semibold">{quantity}</span>
+              <button
+                onClick={handleIncrement}
+                className="text-xs font-bold hover:bg-green-600 rounded transition-colors duration-200 w-4 h-4 flex items-center justify-center"
+              >
+                +
+              </button>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ProductCard;
