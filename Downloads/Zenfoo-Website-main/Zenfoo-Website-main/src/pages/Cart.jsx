@@ -216,7 +216,7 @@ const Cart = () => {
         </button>
         <button onClick={() => setStep("cart")} className="w-full mt-2 border py-3 rounded-lg font-semibold text-gray-700">
           Back to Cart
-        </button>
+        </button> 
       </div>
     </div>
   );
