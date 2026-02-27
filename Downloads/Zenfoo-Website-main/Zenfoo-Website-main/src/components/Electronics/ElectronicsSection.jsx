@@ -189,30 +189,8 @@ const FreshMeat = () => {
       image: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400&h=300&fit=crop",
       unit: "7-piece set",
     },
-    {
-      id: 8,
-      name: "Luxury Bath Essentials",
-      price: 799,
-      originalPrice: 999,
-      image: "https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=400&h=300&fit=crop",
-      unit: "Gift combo",
-    },
-    {
-      id: 9,
-      name: "Baby Care Gentle Lotion",
-      price: 329,
-      originalPrice: 399,
-      image: "https://images.unsplash.com/photo-1581804928342-4e3405e39c91?w=400&h=300&fit=crop",
-      unit: "150 ml bottle",
-    },
-    {
-      id: 10,
-      name: "Under Eye Repair Cream",
-      price: 699,
-      originalPrice: 849,
-      image: "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=400&h=300&fit=crop",
-      unit: "20 g jar",
-    },
+   
+   
   ];
 
   return (

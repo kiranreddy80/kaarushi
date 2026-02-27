@@ -248,7 +248,7 @@ const Cart = () => {
         {step === "checkout" && cartItems.length > 0 ? renderCheckout() : null}
         {step === "confirmed" ? renderConfirmed() : null}
       </div>
-    </div>
+    </div>                      
   );
 };
 

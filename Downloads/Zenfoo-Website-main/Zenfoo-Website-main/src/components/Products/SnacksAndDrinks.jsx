@@ -149,15 +149,7 @@ import ProductCard from './ProductCard';
 
 const BeautyEssentials = () => {
   const beautyProducts = [
-    {
-      id: 1,
-      name: "Luxury Face Wash",
-      price: 349,
-      originalPrice: 449,
-      image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&h=300&fit=crop",
-      unit: "100 ml",
-    },
-    {
+   {
       id: 2,
       name: "Matte Finish Lipstick",
       price: 599,
@@ -183,20 +175,13 @@ const BeautyEssentials = () => {
     },
     {
       id: 5,
-      name: "Floral Eau De Parfum",
+      name: "Floral Channel Perfume",
       price: 1599,
       originalPrice: 1899,
       image: "https://images.unsplash.com/photo-1541643600914-78b084683601?w=400&h=300&fit=crop",
       unit: "50 ml",
     },
-    {
-      id: 6,
-      name: "Ayurvedic Face Ubtan",
-      price: 349,
-      originalPrice: 449,
-      image: "https://images.unsplash.com/photo-1621961458348-f013d219b50c?w=400&h=300&fit=crop",
-      unit: "100 g",
-    },
+   
     {
       id: 7,
       name: "Under Eye Repair Cream",

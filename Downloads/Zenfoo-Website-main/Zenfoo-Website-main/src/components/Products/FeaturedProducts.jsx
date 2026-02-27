@@ -5,7 +5,7 @@ const FeaturedProducts = () => {
   const featuredProducts = [
     {
       id: 1,
-      name: "Radiance Face Cream",
+      name: "Cinzinc Face Cream",
       price: 649,
       originalPrice: 799,
       image: "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400&h=300&fit=crop",
@@ -13,7 +13,7 @@ const FeaturedProducts = () => {
     },
     {
       id: 2,
-      name: "Hydrating Sheet Mask",
+      name: "Hydrating Body Lotion",
       price: 199,
       originalPrice: 249,
       image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=300&fit=crop",
@@ -29,31 +29,18 @@ const FeaturedProducts = () => {
     },
     {
       id: 4,
-      name: "Gentle Face Cleanser",
+      name: "Gentle Hair Mask",
       price: 399,
       originalPrice: 499,
       image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&h=300&fit=crop",
       unit: "100 ml tube",
     },
-    {
-      id: 5,
-      name: "Vitamin C Face Serum",
-      price: 899,
-      originalPrice: 1099,
-      image: "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=400&h=300&fit=crop",
-      unit: "30 ml bottle",
-    },
-    {
-      id: 6,
-      name: "Nourishing Hair Mask",
-      price: 549,
-      originalPrice: 699,
-      image: "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400&h=300&fit=crop",
-      unit: "200 g tub",
-    },
+  
+
+  
     {
       id: 7,
-      name: "Floral Eau De Parfum",
+      name: "CHANNEL Perfume",
       price: 1599,
       originalPrice: 1899,
       image: "https://images.unsplash.com/photo-1541643600914-78b084683601?w=400&h=300&fit=crop",
@@ -83,14 +70,7 @@ const FeaturedProducts = () => {
       image: "https://images.unsplash.com/photo-1591360236480-4ed861025fa1?w=400&h=300&fit=crop",
       unit: "Single compact",
     },
-    {
-      id: 11,
-      name: "Under Eye Gel",
-      price: 699,
-      originalPrice: 849,
-      image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&h=300&fit=crop",
-      unit: "20 ml tube",
-    },
+   
     {
       id: 12,
       name: "Luxury Bath Soap Bar",

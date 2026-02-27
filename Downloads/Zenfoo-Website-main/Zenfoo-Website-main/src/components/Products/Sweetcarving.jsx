@@ -5,7 +5,7 @@ const SweetCravingsMunchies = () => {
   const cosmatics = [
     {
       id: 1,
-      name: "Vitamin C Glow Face Serum",
+      name: "Ghadi Bar Soaps",
       price: 899,
       originalPrice: 1199,
       image: "https://images.pexels.com/photos/6621463/pexels-photo-6621463.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
@@ -29,7 +29,7 @@ const SweetCravingsMunchies = () => {
     },
     {
       id: 4,
-      name: "Under Eye Repair Gel",
+      name: "Under Eye Repair serum",
       price: 499,
       originalPrice: 699,
       image: "https://images.pexels.com/photos/4041391/pexels-photo-4041391.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
@@ -43,14 +43,7 @@ const SweetCravingsMunchies = () => {
       image: "data:image/avif;base64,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",
       unit: "150 ml"
     },
-    {
-      id: 6,
-      name: "Rose Water Skin Toner",
-      price: 299,
-      originalPrice: 399,
-      image: "https://images.pexels.com/photos/6621281/pexels-photo-6621281.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
-      unit: "200 ml"
-    },
+   
     {
       id: 7,
       name: "SPF 50 Sunscreen Lotion",
@@ -69,7 +62,7 @@ const SweetCravingsMunchies = () => {
     },
     {
       id: 9,
-      name: "Luxury Body Butter Cream",
+      name: "Luxury Body Lotion ",
       price: 799,
       originalPrice: 999,
       image: "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQwE6KfvLE7Gy6VauPGUXd8XRpNl7vs8PvQH97SRy-FzffqVfZLKSJpijqtL0D1P0yZCBKF8L5v8rZb4OxgWaDVhaFeS5SL7boyitwoweqnQxl9qgjTZ694Xa8m",

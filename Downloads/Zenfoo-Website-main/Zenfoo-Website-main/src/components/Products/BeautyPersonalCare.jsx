@@ -5,7 +5,7 @@ const SkinCare = () => {
   const skinCareProducts = [
     {
       id: 1,
-      name: "Himalaya Face Wash",
+      name: "Make Up Remover",
       price: 125,
       originalPrice: 145,
       image: "https://images.pexels.com/photos/3373736/pexels-photo-3373736.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
@@ -13,7 +13,7 @@ const SkinCare = () => {
     },
     {
       id: 2,
-      name: "Nivea Moisturizing Cream",
+      name: "Bridal Makeup Kit",
       price: 165,
       originalPrice: 185,
       image: "https://images.pexels.com/photos/3018845/pexels-photo-3018845.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
@@ -21,7 +21,7 @@ const SkinCare = () => {
     },
     {
       id: 3,
-      name: "Lakme Sunscreen SPF 50",
+      name: "Lakme Night Serum",
       price: 285,
       originalPrice: 320,
       image: "https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
@@ -37,7 +37,7 @@ const SkinCare = () => {
     },
     {
       id: 5,
-      name: "Plum Face Serum",
+      name: "Plum Face kit",
       price: 445,
       originalPrice: 495,
       image: "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
@@ -53,7 +53,7 @@ const SkinCare = () => {
     },
     {
       id: 7,
-      name: "Mamaearth Vitamin C Serum",
+      name: "Ordinary Vitamin C Serum",
       price: 549,
       originalPrice: 599,
        image: "https://images.pexels.com/photos/3685523/pexels-photo-3685523.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
@@ -76,30 +76,16 @@ const SkinCare = () => {
       image: "https://images.pexels.com/photos/4465831/pexels-photo-4465831.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
       unit: "100ml"
     },
-    {
-      id: 10,
-      name: "The Face Shop Toner",
-      price: 325,
-      originalPrice: 375,
-      image: "https://images.pexels.com/photos/3685523/pexels-photo-3685523.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
-      unit: "150ml"
-    },
+ 
     {
       id: 11,
-      name: "Lotus Herbals Day Cream",
+      name: "The Ordianry Face Kit",
       price: 275,
       originalPrice: 315,
       image: "https://images.pexels.com/photos/3685530/pexels-photo-3685530.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
       unit: "50g"
     },
-    {
-      id: 9,
-      name: "Neutrogena Hydro Boost",
-      price: 425,
-      originalPrice: 475,
-       image: "https://images.pexels.com/photos/3762879/pexels-photo-3762879.jpeg?auto=compress&cs=tinysrgb&w=400&h=300",
-      unit: "50g"
-    },
+   
    
   ];
 

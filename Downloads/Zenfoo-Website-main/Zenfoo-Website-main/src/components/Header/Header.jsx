@@ -29,6 +29,14 @@ const Header = () => {
             <SearchBar />
           </div>
 
+          {/* About Us Link */}
+          <a
+            href="#about-us"
+            className="order-2 sm:order-none text-zenfoo-dark hover:text-zenfoo-primary transition-colors duration-200 px-2 sm:px-3 py-2 rounded-lg hover:bg-zenfoo-muted/5 font-medium whitespace-nowrap"
+          >
+            About Us
+          </a>
+
           {/* User Actions */}
           <div className="ml-auto sm:ml-0 flex-shrink-0">
             <UserActions />

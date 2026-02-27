@@ -20,7 +20,10 @@ const teamMembers = [
 
 const AboutUs = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#F7F3EF] via-white to-[#F1F6F9] py-14 sm:py-18 lg:py-22">
+    <section
+      id="about-us"
+      className="relative overflow-hidden bg-gradient-to-b from-[#F7F3EF] via-white to-[#F1F6F9] py-14 sm:py-18 lg:py-22"
+    >
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute -top-24 right-6 h-56 w-56 rounded-full bg-[#E7F0F6] blur-3xl opacity-70" />
         <div className="absolute -bottom-28 left-6 h-72 w-72 rounded-full bg-[#FCEAD8] blur-3xl opacity-60" />

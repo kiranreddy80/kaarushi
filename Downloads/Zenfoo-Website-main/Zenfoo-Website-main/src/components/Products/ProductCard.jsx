@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { getFallbackImage } from "../../utils/fallbackImages";
+import { getProductDescription } from "../../utils/productDescriptions";
 import { useCart } from "../../context/CartContext";
 
 const ProductCard = ({ product }) => {
@@ -10,6 +11,8 @@ const ProductCard = ({ product }) => {
   const [currentImage, setCurrentImage] = useState(product.image);
 
   const productKey = `${product.name}__${product.unit}`;
+  const productDescription =
+    product.description || getProductDescription(product.name, product.unit);
 
   const handleImageError = () => {
     if (!imageError) {
@@ -59,6 +62,10 @@ const ProductCard = ({ product }) => {
         <h3 className="text-xs font-medium text-zenfoo-dark mb-1 line-clamp-2 leading-tight h-8">
           {product.name}
         </h3>
+
+        <p className="text-[10px] text-zenfoo-muted mb-1 line-clamp-2 leading-tight min-h-7">
+          {productDescription}
+        </p>
 
         <p className="text-xs text-zenfoo-muted mb-2">{product.unit}</p>
 
