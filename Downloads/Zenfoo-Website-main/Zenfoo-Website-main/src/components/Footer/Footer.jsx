@@ -153,7 +153,7 @@ const navigate = useNavigate();
                 <div>
                   <h3 className="font-semibold text-lg mb-4">Company</h3>
                   <ul className="space-y-2 text-zenfoo-muted">
-                    <li>About Us</li>
+               
                     <li>Careers</li>
                     <li>Blog</li>
                     <li>Press</li>
@@ -171,31 +171,14 @@ const navigate = useNavigate();
                   </ul>
                 </div>
 
-                {/* LEGAL */}
-                <div>
-                  <h3 className="font-semibold text-lg mb-4">Legal</h3>
-                  <ul className="space-y-2 text-zenfoo-muted">
-                    <li>
-                      <button onClick={() => setOpenModal("terms")} className="hover:text-white">
-                        Terms & Conditions
-                      </button>
-                    </li>
-                    <li>
-                      <button onClick={() => setOpenModal("privacy")} className="hover:text-white">
-                        Privacy Policy
-                      </button>
-                    </li>
-                  </ul>
-                </div>
+               
 
                 {/* QUICK LINKS */}
                 <div>
                   <h3 className="font-semibold text-lg mb-4">Quick Links</h3>
                   <ul className="space-y-2 text-zenfoo-muted">
-                    <li>Fruits & Vegetables</li>
-                    <li>Dairy & Eggs</li>
-                    <li>Snacks & Drinks</li>
-                    <li>Personal Care</li>
+                    <li>Beauty Care</li>
+                   <li>Personal Care</li>
                   </ul>
                 </div>
 
