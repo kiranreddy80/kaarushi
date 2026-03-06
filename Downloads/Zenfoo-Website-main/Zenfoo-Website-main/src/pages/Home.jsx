@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import Header from '../components/Header/Header';
 import Hero from '../components/Hero/Hero';
 import CategoriesGrid from '../components/Categories/CategoriesGrid';
@@ -10,7 +10,6 @@ import CategoryShowcase from '../components/CategoryShowcase/CategoryShowcase';
 import BrandShowcase from '../components/Brands/BrandShowcase';
 import DealsSection from '../components/Deals/DealsSection';
 import Footer from '../components/Footer/Footer';
-import ComingSoonPopup from '../components/ComingSoon/ComingSoonPopup';
 import ElectronicsSection from '../components/Electronics/ElectronicsSection';
 import Contact  from '../components/contact/ContactSection';
 import TermsPrivacySection from '../components/Terms&privacypolicy/TermsPrivacySection';
@@ -22,13 +21,8 @@ import PrivacyPolicy from '../components/privacy/PrivacyPolicy';
 import AboutUs from '../components/AboutUs';
 
 const Home = () => {
-  const [showComingSoon, setShowComingSoon] = useState(true);
-
   return (
     <div className="min-h-screen bg-zenfoo-light w-full px-3 sm:px-4 md:px-6 lg:px-8">
-      {/* Coming Soon Popup */}
-      {showComingSoon && <ComingSoonPopup onClose={() => setShowComingSoon(false)} />}
-      
       {/* Header Section */}
       <Header />
       

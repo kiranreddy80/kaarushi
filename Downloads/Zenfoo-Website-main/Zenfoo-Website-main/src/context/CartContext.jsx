@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useMemo, useState } from "react";
+import { getProductDescription } from "../utils/productDescriptions";
 
 const CartContext = createContext(null);
 
@@ -36,6 +37,8 @@ export const CartProvider = ({ children }) => {
         {
           productKey,
           name: product.name,
+          description:
+            product.description || getProductDescription(product.name, product.unit),
           unit: product.unit,
           image: product.image,
           price: normalizePrice(product.price),

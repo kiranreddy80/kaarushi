@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useCart } from "../context/CartContext";
+import { getProductDescription } from "../utils/productDescriptions";
 
 const Cart = () => {
   const {
@@ -112,6 +113,9 @@ const Cart = () => {
             <img src={item.image} alt={item.name} className="w-16 h-16 sm:w-20 sm:h-20 rounded-lg object-cover bg-gray-100 shrink-0" />
             <div className="flex-1 min-w-0">
               <h3 className="font-semibold text-gray-900 text-sm sm:text-base truncate">{item.name}</h3>
+              <p className="text-xs sm:text-sm text-gray-500 line-clamp-2">
+                {item.description || getProductDescription(item.name, item.unit)}
+              </p>
               <p className="text-sm text-gray-500">{item.unit}</p>
               <p className="text-sm font-bold text-gray-900 mt-1">Rs {item.price}</p>
             </div>

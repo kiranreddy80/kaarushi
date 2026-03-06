@@ -149,7 +149,7 @@ const ComingSoonPopup = ({ onClose }) => {
         </div>
       </div>
     </div>
-  ); jhj
+  );
 };
 
 export default ComingSoonPopup;

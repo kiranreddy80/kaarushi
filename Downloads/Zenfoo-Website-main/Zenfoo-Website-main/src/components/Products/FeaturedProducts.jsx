@@ -116,7 +116,7 @@ const FeaturedProducts = () => {
               <ProductCard key={product.id} product={product} />
             ))}
           </div>
-
+      
           <div className="absolute top-0 right-0 bottom-4 w-20 bg-gradient-to-l from-white to-transparent pointer-events-none" />
         </div>
       </div>
